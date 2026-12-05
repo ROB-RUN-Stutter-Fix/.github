@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="(https://i.postimg.cc/DwQ8ZLYd/1ae5a295-af0e-4e26-b6c9-861b951a58c5.png)">
+  <img src="https://i.postimg.cc/DwQ8ZLYd/1ae5a295-af0e-4e26-b6c9-861b951a58c5.png" alt="ROB RUN Banner" width="100%">
 </p>
 
 <p align="center">
